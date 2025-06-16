@@ -8,7 +8,7 @@ Transitions from one color to another.
 
 Usage: `particle two_colored_drip_hang {r_from} {g_from} {b_from} {r_to} {g_to} {b_to} {glowing} {x} {y} {z} {dx} {dy} {dz} {count} {force}`
 
-# `colored_leaf
+# `colored_leaf`
 Colorable cherry blossom leaf particle.
 
 Usage: `particle colored_leaf {r} {g} {b} {glowing} {x} {y} {z} {dx} {dy} {dz} {count} {force}`
